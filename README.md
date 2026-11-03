@@ -5,7 +5,6 @@
 - 📍 **Currently based in**: Berlin, Germany  
 - 🗺️ **Passion**: Exploring new places and cultures — I love to travel!  
 - 📚 **Fun fact**: I’m an avid reader with a speed-reading ability of over **650 WPM**.  
-- 💻 **Current Journey**: Learning **Web Development** at the **Spiced Academy Bootcamp**.  
 
 ---
 
