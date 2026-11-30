@@ -73,7 +73,11 @@ I like working across the full stack — from data modelling and APIs to the UI 
 
 ### Featured Projects
 
-Check out my pinned repositories below for projects, experiments, and things I've built.
+A few things I've built recently:
+
+- **[gylt-app](https://github.com/v-aru/gylt-app)** — A personal management app for tracking habits and subscriptions.
+- **[IMAGO-Search](https://github.com/v-aru/IMAGO-Search)** — A full-stack media search application built with Next.js and TypeScript.
+- **[tank-tally](https://github.com/v-aru/tank-tally)** — A petrol expense tracker with receipt scanning, OCR and currency conversion.
 
 ### Let's Connect
 
