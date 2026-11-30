@@ -38,4 +38,4 @@ Check out my pinned repositories below for projects, experiments, and things I'v
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/arunima-venkatesan/) · [GitHub](https://github.com/v-aru)
+[LinkedIn](https://www.linkedin.com/in/arunima-venkatesan/) 
