@@ -1,36 +1,32 @@
 # Hi, I'm Arunima 👋
 
-### Senior Software Engineer | Full Stack | AI & Cloud
+### Full-Stack Software Engineer
 
-I’m a software engineer with **9+ years of experience** building applications, backend services, integrations, and data-driven products.
+I'm a software engineer with **9+ years of experience** building applications, backend services, integrations, and data-driven products.
 
-I enjoy working across the stack — from designing APIs and backend systems to building intuitive frontend experiences — and more recently, building AI-powered features using LLMs, retrieval systems, and cloud infrastructure.
+I like working across the full stack — from data modelling and APIs to the UI that sits on top — and I pay particular attention to the parts that are easy to skip: file exports, auth, email delivery, OCR pipelines, currency conversion — the plumbing that makes an app actually usable day to day.
 
-- 🔭 Building full-stack applications and AI-powered product features
-- 🧠 Exploring LLM applications, RAG, AI agents, and applied AI engineering
-- ☁️ Working with cloud services, serverless architectures, and distributed systems
-- 💻 Primarily working with TypeScript, Node.js, Python, and React
+- 🔭 Building full-stack products end-to-end, from data model to UI
+- 💻 Primarily working with TypeScript, React/Next.js, and Node.js/Express
+- 🧰 Enjoy the less glamorous problems — OCR, file exports, auth, third-party integrations
 - 🌱 Always learning, experimenting, and building
 
 ### Tech Stack
 
 **Languages**  
-TypeScript · JavaScript · Python · SQL
+TypeScript · JavaScript · SQL
 
 **Frontend**  
-React · Next.js · Redux Toolkit · Tailwind CSS
+React · Next.js · Tailwind CSS · styled-components
 
 **Backend**  
-Node.js · NestJS · Django · Flask · REST APIs
+Node.js · Express · REST APIs · NextAuth
 
 **Data**  
-PostgreSQL · MySQL · MongoDB · Prisma · Hasura
+MongoDB · SQLite
 
-**Cloud & Infrastructure**  
-AWS · Azure · Serverless · Docker
-
-**AI & LLMs**  
-OpenAI API · LangChain · RAG · Vector Search
+**Tooling & Integrations**  
+OCR (Tesseract.js) · PDF/Excel generation · SMTP email delivery · Vercel
 
 ### Featured Projects
 
@@ -38,4 +34,4 @@ Check out my pinned repositories below for projects, experiments, and things I'v
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/arunima-venkatesan/) 
+[LinkedIn](https://www.linkedin.com/in/arunima-venkatesan/) · [GitHub](https://github.com/v-aru)
