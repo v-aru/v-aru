@@ -52,7 +52,7 @@ I like working across the full stack — from data modelling and APIs to the UI 
 </td>
 </tr>
 <tr>
-<td><strong>☁️ AI & Cloud</strong></td>
+<td><strong>AI & Cloud</strong></td>
 <td>
 <a href="https://openai.com"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /></a>
 <a href="https://www.langchain.com"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /></a>
