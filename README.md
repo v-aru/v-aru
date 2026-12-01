@@ -88,7 +88,3 @@ A few things I've built recently:
 - **[gylt-app](https://github.com/v-aru/gylt-app)** — A personal management app for tracking habits and subscriptions.
 - **[IMAGO-Search](https://github.com/v-aru/IMAGO-Search)** — A full-stack media search application built with Next.js and TypeScript.
 - **[tank-tally](https://github.com/v-aru/tank-tally)** — A fuel expense tracker with receipt scanning, OCR and currency conversion.
-
-### Let's Connect
-
-[LinkedIn](https://www.linkedin.com/in/arunima-venkatesan/)
